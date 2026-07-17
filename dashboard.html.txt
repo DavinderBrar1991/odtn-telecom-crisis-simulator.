@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Dashboard | ODTN.NEWS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>ODTN.NEWS</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="simulator.html">Simulator</a>
+    </nav>
+
+</header>
+
+<section class="dashboard">
+
+<h2>Executive Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<h2>Threat Level</h2>
+<p>🔴 Critical</p>
+</div>
+
+<div class="card">
+<h2>Incident Status</h2>
+<p>Active</p>
+</div>
+
+<div class="card">
+<h2>Affected Customers</h2>
+<p>2.4 Million</p>
+</div>
+
+<div class="card">
+<h2>Recovery Progress</h2>
+<p>75%</p>
+</div>
+
+</div>
+
+<h2>Incident Timeline</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<strong>09:00 AM</strong><br>
+Customers report widespread telecom outage.
+</div>
+
+<div class="timeline-item">
+<strong>09:30 AM</strong><br>
+Security Operations Center begins investigation.
+</div>
+
+<div class="timeline-item">
+<strong>10:00 AM</strong><br>
+Cybersecurity incident officially declared.
+</div>
+
+<div class="timeline-item">
+<strong>10:30 AM</strong><br>
+Affected network segments are isolated.
+</div>
+
+<div class="timeline-item">
+<strong>12:00 PM</strong><br>
+Recovery and system rebuilding begin.
+</div>
+
+<div class="timeline-item">
+<strong>04:00 PM</strong><br>
+Critical services are gradually restored.
+</div>
+
+</div>
+
+<h2>Root Cause</h2>
+
+<div class="card">
+
+<p>
+Attackers gained privileged access and installed malicious firmware
+on critical network equipment, leading to widespread disruption.
+</p>
+
+</div>
+
+<h2>Services Affected</h2>
+
+<div class="cards">
+
+<div class="card">
+Healthcare
+</div>
+
+<div class="card">
+Banking
+</div>
+
+<div class="card">
+Emergency Services
+</div>
+
+<div class="card">
+Public Infrastructure
+</div>
+
+</div>
+
+<h2>Actions Taken</h2>
+
+<div class="card">
+
+<ul style="text-align:left; padding-left:20px;">
+
+<li>✔ Declared cybersecurity incident</li>
+
+<li>✔ Activated Incident Response Team</li>
+
+<li>✔ Isolated compromised network segments</li>
+
+<li>✔ Preserved forensic evidence</li>
+
+<li>✔ Rebuilt trusted network infrastructure</li>
+
+<li>✔ Began restoring critical services</li>
+
+</ul>
+
+</div>
+
+<h2>Recommendations</h2>
+
+<div class="cards">
+
+<div class="card">
+Enable Multi-Factor Authentication
+</div>
+
+<div class="card">
+Improve Security Monitoring
+</div>
+
+<div class="card">
+Conduct Regular Tabletop Exercises
+</div>
+
+<div class="card">
+Strengthen Identity & Access Management
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 ODTN.NEWS | Cyber Crisis Simulation
+</p>
+
+</footer>
+
+</body>
+
+</html>

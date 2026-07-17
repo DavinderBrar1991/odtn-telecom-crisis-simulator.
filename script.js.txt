@@ -1,0 +1,77 @@
+let score = 0;
+let answered = 0;
+
+function correct(button){
+
+if(button.disabled) return;
+
+score++;
+answered++;
+
+button.style.background="green";
+button.innerHTML="✔ Correct";
+
+disableQuestion(button);
+
+updateScore();
+
+}
+
+function wrong(button){
+
+if(button.disabled) return;
+
+answered++;
+
+button.style.background="red";
+button.innerHTML="✖ Incorrect";
+
+disableQuestion(button);
+
+updateScore();
+
+}
+
+function disableQuestion(button){
+
+let buttons = button.parentElement.querySelectorAll("button");
+
+buttons.forEach(btn=>{
+
+btn.disabled=true;
+
+});
+
+}
+
+function updateScore(){
+
+document.getElementById("result").innerHTML=
+"Score: "+score+" / 5";
+
+if(answered==5){
+
+if(score==5){
+
+document.getElementById("result").innerHTML=
+"🏆 Perfect! Score: 5/5<br>You handled the cyber crisis like an Incident Commander.";
+
+}
+
+else if(score>=3){
+
+document.getElementById("result").innerHTML=
+"👍 Score: "+score+"/5<br>Good job! You made mostly correct decisions.";
+
+}
+
+else{
+
+document.getElementById("result").innerHTML=
+"⚠ Score: "+score+"/5<br>Your decisions increased the impact of the attack.";
+
+}
+
+}
+
+}

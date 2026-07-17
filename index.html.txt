@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ODTN.NEWS | Telecom Cyber Crisis</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ODTN.NEWS</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="simulator.html">Simulator</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>🚨 Breaking News</h2>
+
+<h1>Major Cyberattack Disrupts ODTN Telecom</h1>
+
+<p>
+
+A widespread telecommunications outage has disrupted healthcare,
+financial services, emergency response, and public infrastructure.
+Security teams are investigating a suspected cyberattack while
+working to restore services.
+
+</p>
+
+<a class="btn" href="dashboard.html">View Dashboard</a>
+
+<a class="btn2" href="simulator.html">Start Crisis Simulator</a>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h2>Incident Status</h2>
+<p>🔴 Active</p>
+</div>
+
+<div class="card">
+<h2>Threat Level</h2>
+<p>Critical</p>
+</div>
+
+<div class="card">
+<h2>Services Affected</h2>
+<p>Healthcare, Finance, Emergency Services</p>
+</div>
+
+<div class="card">
+<h2>Response Team</h2>
+<p>Activated</p>
+</div>
+
+</section>
+
+<section class="summary">
+
+<h2>Executive Summary</h2>
+
+<p>
+
+ODTN Telecom is responding to a large-scale cyber incident affecting
+critical infrastructure. Technical teams, executives, legal advisors,
+and communications staff are coordinating efforts to contain the attack,
+restore services, and keep the public informed.
+
+</p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 ODTN.NEWS |
+Cyber Crisis Simulation Project
+
+</p>
+
+</footer>
+
+</body>
+</html>

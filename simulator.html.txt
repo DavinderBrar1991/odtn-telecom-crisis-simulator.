@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ODTN Crisis Simulator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ODTN.NEWS</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="simulator.html">Simulator</a>
+
+</nav>
+
+</header>
+
+<section class="quiz">
+
+<h2 style="text-align:center;margin-bottom:40px;">
+Cyber Crisis Decision Simulator
+</h2>
+
+<p style="text-align:center;margin-bottom:40px;">
+You are the Incident Commander at ODTN Telecom.
+Choose the best action for each situation.
+</p>
+
+<div class="question">
+
+<h3>Question 1</h3>
+
+<p>
+Customers report a major telecom outage before monitoring systems detect it.
+What should you do first?
+</p>
+
+<button onclick="correct(this)">Declare a Cyber Incident</button>
+
+<button onclick="wrong(this)">Ignore Customer Reports</button>
+
+<button onclick="wrong(this)">Wait Until Tomorrow</button>
+
+</div>
+
+<div class="question">
+
+<h3>Question 2</h3>
+
+<p>
+Evidence shows attackers are moving through the network.
+What is the best response?
+</p>
+
+<button onclick="correct(this)">Isolate Affected Network Segments</button>
+
+<button onclick="wrong(this)">Restart Every Computer</button>
+
+<button onclick="wrong(this)">Continue Normal Operations</button>
+
+</div>
+
+<div class="question">
+
+<h3>Question 3</h3>
+
+<p>
+Healthcare and emergency services are affected.
+What should management do?
+</p>
+
+<button onclick="correct(this)">Activate the Business Continuity Plan</button>
+
+<button onclick="wrong(this)">Wait for More Complaints</button>
+
+<button onclick="wrong(this)">Ignore the Situation</button>
+
+</div>
+
+<div class="question">
+
+<h3>Question 4</h3>
+
+<p>
+Attackers may have stolen administrator credentials.
+What should the security team do?
+</p>
+
+<button onclick="correct(this)">Reset Privileged Accounts</button>
+
+<button onclick="wrong(this)">Do Nothing</button>
+
+<button onclick="wrong(this)">Delete User Accounts</button>
+
+</div>
+
+<div class="question">
+
+<h3>Question 5</h3>
+
+<p>
+The incident has been contained.
+What should happen next?
+</p>
+
+<button onclick="correct(this)">Review Lessons Learned and Improve Security</button>
+
+<button onclick="wrong(this)">Forget About the Incident</button>
+
+<button onclick="wrong(this)">Turn Off Monitoring</button>
+
+</div>
+
+<h2 class="result" id="result">
+Score: 0 / 5
+</h2>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 ODTN.NEWS
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
